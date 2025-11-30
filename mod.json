@@ -1,0 +1,22 @@
+{
+	"geode": "4.10.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "gdemerald.no-endscreen-shake",
+	"name": "No Endscreen Shake",
+	"version": "v1.0.0",
+	"developer": "gdemerald",
+	"description": "Removes the camera shake upon level complete",
+	"settings": {
+		"enable": {
+			"name": "Disable Endscreen Shake",
+			"type": "bool",
+			"description": "Disable shake effect upon level complete",
+			"default": true
+		}
+	}
+}
